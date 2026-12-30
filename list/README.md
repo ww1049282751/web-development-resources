@@ -407,6 +407,7 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | [RatedWithAI](https://ratedwithai.com/)                                     |
 | [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/)    |
 | [ABC Use All Five](https://abc.useallfive.com/)                             |
+| [VPAT 2.5 & WCAG 2.1 AA Checklist Kit](https://github.com/ww1049282751/vpat-2-5-wcag-checklist-kit) |
 
 [⬆ back to top](#table-of-contents)
 
